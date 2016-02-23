@@ -146,7 +146,7 @@ For gesture recognition:
 The main program is the same with using serial library and GUI presentation. 
 The gesture works by making a cuircular hand movement over the leap motion. This is detected by using the database of gestures situated in the leap library, it is the same concept as machine learning where the gestures are compared with the huge database to identify different gestures. The code for detecting the gesture and then controlling the grabber is:
 
-public void leapOnCircleGesture(CircleGesture g, int state){
+'public void leapOnCircleGesture(CircleGesture g, int state){
   int       id               = g.getId();
   Finger    finger           = g.getFinger();
   PVector   position_center  = g.getCenter();
@@ -170,7 +170,7 @@ public void leapOnCircleGesture(CircleGesture g, int state){
   }
 myPort.write("5,"+0+ "\n"); // write to the motor- the 5th motor is the grabber
 }
-
+'
 =======
 Explanation:
 
